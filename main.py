@@ -20,12 +20,12 @@ def main():
     """Main entry point for PDF processing pipeline."""
     # Configuration
     config = PipelineConfig(
-        pdf_path=Path("data/short_complex_manual.pdf"),
+        pdf_path=Path("data/DO_NOT_KovSpec.pdf"),
         output_dir=Path("output"),
         model_name="openai/gpt-4o",
         skip_ocr_if_exists=True,
         skip_metadata_if_exists=True,
-        max_pages=6,  # Limit to first 10 pages for testing (set to None to process all pages)
+        max_pages=50,  # Limit to first 10 pages for testing (set to None to process all pages)
     )
 
     # Create processor and run pipeline
